@@ -828,6 +828,7 @@ export default function Home() {
                     </div>
                   </div>
 
+
                   <div className="space-y-6 mb-8">
                     <h4 className="font-label-caps text-[11px] uppercase tracking-widest text-primary font-bold">Key Highlights & Focus</h4>
                     <ul className="space-y-4">
